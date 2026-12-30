@@ -1,0 +1,1 @@
+{"description":"Minimalna wersja testowa Musical World pod Render","engines":{"node":">=18"},"main":"server.js","name":"musical-world-test","private":true,"scripts":{"start":"node server.js"},"version":"0.1.0"}
